@@ -4,10 +4,10 @@
 
 Code for static and dynamic functional connectivity (FC) analysis of mouse resting-state fMRI. It accompanies:
 
-> Grudny MM, Rodriguez N, et al. *Multi-method assessment of functional connectivity in TgCRND8 and 5XFAD mice reveals robust static and hidden Markov state effects of amyloidosis.* (eLife, submitted; preprint doi:10.64898/2026.04.26.720907)
+> Grudny MM, Rodriguez N, et al. *Hyperconnectivity, network segregation and altered dynamic state occupancy in two amyloid mouse models.* bioRxiv preprint [doi:10.64898/2026.04.26.720907](https://doi.org/10.64898/2026.04.26.720907); submitted to eLife.
 
 **The study's data:**
-- 95 scans from 78 mice in 7 groups (non-transgenic, TgCRND8 and 5XFAD; young, middle-aged and aged). The transgenic mice were scanned at two ages; the non-transgenic mice once
+- 95 scans from 69 mice in 7 groups (non-transgenic, TgCRND8 and 5XFAD; young, middle-aged and aged). 26 mice were scanned twice: 5 TgCRND8, 12 5XFAD and 9 non-transgenic (B6D2)
 - 82 ROIs
 - spin-echo EPI at 11.1 T, TR 2 s, 570 volumes after preprocessing
 - the raw BIDS data are on OpenNeuro (ds008951)

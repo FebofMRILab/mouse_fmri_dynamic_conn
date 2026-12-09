@@ -1,7 +1,7 @@
 # Complex PCA (cPCA): package for the paper
 
 Packaged 11 November 2026. This package holds the scripts, result tables and figures behind
-the complex PCA part of the dynamic functional connectivity paper (95 scans from 78 mice, 7 groups,
+the complex PCA part of the dynamic functional connectivity paper (95 scans from 69 mice, 7 groups,
 82 ROIs, TR = 2 s).
 
 Complex PCA is applied as published by Bolt et al. (2022), in the same way as the HMM

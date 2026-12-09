@@ -1,7 +1,7 @@
 {
   "title": "mouse_fmri_dynamic_conn: static and dynamic functional connectivity analysis of mouse resting-state fMRI",
   "upload_type": "software",
-  "description": "Code for static functional connectivity (graph theory, network-based statistic), hidden Markov model states (HMM-MAR) and window-free dynamic functional connectivity (DCC-GARCH, complex PCA) in mouse resting-state fMRI, as used in Grudny, Rodriguez et al., 'Multi-method assessment of functional connectivity in TgCRND8 and 5XFAD mice reveals robust static and hidden Markov state effects of amyloidosis'. The README gives the run order, mapped to the paper's figures.",
+  "description": "Code for static functional connectivity (graph theory, network-based statistic), hidden Markov model states (HMM-MAR) and window-free dynamic functional connectivity (DCC-GARCH, complex PCA) in mouse resting-state fMRI, as used in Grudny, Rodriguez et al., 'Hyperconnectivity, network segregation and altered dynamic state occupancy in two amyloid mouse models'. The README gives the run order, mapped to the paper's figures.",
   "creators": [
     {
       "name": "Febo, Marcelo",
